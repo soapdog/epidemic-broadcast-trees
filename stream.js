@@ -16,6 +16,7 @@ function EBTStream (peer, remote, version, client, onClose) {
   this.remote = remote
   this.peer = peer
   this.version = version
+  this.format = "classic"
   this.peer.state =
     events.connect(this.peer.state, {id: remote, ts: timestamp(), client: client})
   this.ended = false
